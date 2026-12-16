@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<head>
+    <title>kovalchuk z39</title>
+</head>
+<body>
+<b style="color: green; font-size: 24px;">Menu</b><br>
+<b style="color: red; font-size: 24px;">1 - Czerwony</b><br>
+<b style="color: blue; font-size: 24px;">2 - Niebieski</b><br>
+<input type="text" id="kolor">
+<button onclick="sprawdz()">Sprawdź</button>
+<script>
+function sprawdz() {
+    var x = document.getElementById("kolor").value;
+    x = x.toLowerCase();
+    if (x == "1" || x == "czerwony") {
+        document.write("<font color=red size=7>wczytałeś kolor czerwony</font>");
+    }
+    else if (x == "2" || x == "niebieski") {
+        document.write("<font color=blue size=1>wczytałeś kolor niebieski</font>");
+    }
+}
+</script>
+</body>
+</html>
